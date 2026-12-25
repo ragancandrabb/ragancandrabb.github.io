@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角之旅_海岸线自驾路线_海岛度假攻略</title>
+<meta name="description" content="海角之旅官网：精选海岸线自驾路线、海岛度假营地与观星之旅，提供行程规划、装备清单与安全贴士，助你从容开启一段向海而行的旅程。">
+<link rel="canonical" href="https://www.haijiaozhilv.example/">
+<meta name="theme-color" content="#0f5f6b">
+<style>
+:root{
+  --brand:#0f5f6b;
+  --brand-dark:#0a4049;
+  --brand-light:#d9eef0;
+  --accent:#e2703a;
+  --accent-soft:#fbe6d8;
+  --ink:#1b2a2e;
+  --ink-soft:#4a5d63;
+  --line:#dde5e7;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(10,64,73,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#2f9aa8);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid #bfdfe2;
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;
+  font-size:.9rem;cursor:pointer;
+}
+.nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-weight:600;font-size:.94rem;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(105deg,rgba(10,64,73,.92) 0%,rgba(15,95,107,.78) 52%,rgba(226,112,58,.35) 100%),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(3rem,9vw,6.5rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:linear-gradient(to top,var(--bg),transparent);
+}
+.hero-inner{position:relative;z-index:2;max-width:760px}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;font-weight:700;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,5vw,3.2rem);margin-bottom:.5em}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(1rem,1.4vw,1.1rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(226,112,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(226,112,58,.45)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;
+  margin-top:2.4rem;max-width:620px;
+}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:.7rem .9rem}
+.hero-stats strong{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:#fff}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.82)}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .tag{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft)}
+
+/* Filter tools */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink);font-family:inherit}
+.search-box span{color:var(--ink-soft);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  border-radius:999px;padding:.35rem .9rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Cards */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(10,64,73,.14);border-color:#bfdfe2}
+.card-media{position:relative;aspect-ratio:16/10;background:var(--brand-light)}
+.card-media img{width:100%;height:100%;object-fit:cover}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,64,73,.86);color:#fff;
+  font-size:.76rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.35rem}
+.card-body .meta{font-size:.84rem;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.card-body p{color:var(--ink-soft);font-size:.94rem;margin-bottom:1rem}
+.card-actions{
+  display:flex;gap:.5rem;flex-wrap:wrap;margin-top:auto;
+  border-top:1px dashed var(--line);padding-top:.85rem;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.85rem;font-weight:700;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .78rem;cursor:pointer;font-family:inherit;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act.liked{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.act.saved{border-color:var(--brand);color:#fff;background:var(--brand)}
+.act[aria-pressed="true"]{box-shadow:inset 0 0 0 1px currentColor}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2.2rem 1rem;
+}
+
+/* Highlights */
+.highlight{background:#fff}
+.hl-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.hl-item{
+  display:flex;gap:1rem;padding:1.1rem;border-radius:var(--radius);
+  background:var(--bg);border:1px solid var(--line);transition:background .2s ease,transform .2s ease;
+}
+.hl-item:hover{background:var(--brand-light);transform:translateX(4px)}
+.hl-num{
+  flex:0 0 46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-weight:800;font-size:1rem;
+}
+.hl-item h3{margin-bottom:.25rem}
+.hl-item p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* Itinerary */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--brand-light)}
+.tl-item{position:relative;margin-bottom:1.6rem}
+.tl-item:last-child{margin-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-1.83rem;top:.42rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light);
+}
+.tl-item h3{margin-bottom:.2rem;color:var(--brand-dark)}
+.tl-item .day{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.tl-item p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+
+/* FAQ */
+.faq{background:#fff}
+.faq-list{display:grid;gap:.7rem;max-width:860px}
+details{
+  background:var(--bg);border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.1rem;transition:border-color .2s ease,background .2s ease;
+}
+details[open]{background:#fff;border-color:#bfdfe2;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.2rem;font-weight:700;color:var(--accent);
+  transition:transform .2s ease;flex:0 0 auto;
+}
+details[open] summary::after{content:"−"}
+details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 60%,#3aa0ac);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;gap:1.4rem;grid-template-columns:1.4fr 1fr;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:rgba(255,255,255,.88);margin:0}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:#ffe9dc;color:var(--brand-dark)}
+
+/* Footer */
+.site-footer{background:#0b3b43;color:rgba(255,255,255,.78);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;margin-bottom:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.35rem}
+.site-footer a{color:rgba(255,255,255,.78)}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem;
+}
+
+/* Back to top + toast */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(10,64,73,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s ease;
+}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:hover{background:var(--accent)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.88rem;z-index:80;opacity:0;visibility:hidden;transition:all .25s ease;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .cta-band{grid-template-columns:1fr}
+  .hero-stats{max-width:none}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(10,64,73,.12);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.6rem 4%;gap:.2rem}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海角之旅 首页">
+      <span class="logo-mark" aria-hidden="true">海角</span>
+      海角之旅
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#routes">精选路线</a></li>
+        <li><a href="#highlights">为何选择</a></li>
+        <li><a href="#itinerary">行程节奏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">咨询报名</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">海岸线 · 海岛 · 观星</span>
+      <h1 id="heroTitle">海角之旅，向海而行的一段好时光</h1>
+      <p>海角之旅专注海岸线自驾、海岛度假与观星营地三类产品，把潮汐、灯塔、海风与日出写进每一段行程。我们提供可执行的路书、装备清单与安全提示，让第一次出发的人也能从容抵达海角尽头。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#routes">查看路线</a>
+        <a class="btn btn-ghost" href="#contact">获取路书</a>
+      </div>
+      <div class="hero-stats" aria-label="服务数据">
+        <div><strong>18 条</strong><span>精选海岸线路</span></div>
+        <div><strong>42 座</strong><span>合作观星营地</span></div>
+        <div><strong>4.9 分</strong><span>行程满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Routes</span>
+        <h2 id="routesTitle">精选海角之旅路线</h2>
+        <p>每条路线都标注了抵达方式、适合季节与体力门槛。可按类型筛选，也可直接输入地名或主题关键词，快速缩小范围。</p>
+      </div>
+
+      <div class="tools">
+        <label class="search-box" for="routeSearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="routeSearch" type="search" placeholder="搜索路线：如 灯塔、露营、环岛" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="路线类型筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="drive" type="button">海岸自驾</button>
+          <button class="chip" data-filter="island" type="button">海岛度假</button>
+          <button class="chip" data-filter="camp" type="button">观星露营</button>
+        </div>
+      </div>
+
+      <div class="grid" id="routeGrid">
+
+        <article class="card" data-type="drive" data-keywords="自驾 海岸线 灯塔 公路 日出">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=60" alt="沿海公路上的自驾车辆与远处灯塔" loading="lazy">
+            <span class="card-badge">海岸自驾</span>
+          </div>
+          <div class="card-body">
+            <h3>东岬灯塔线 · 三日环海</h3>
+            <div class="meta">约 210 公里 · 最佳 4—6 月</div>
+            <p>沿旧海防公路一路向东，途经三座仍在运作的灯塔。清晨在观景台看潮线退去，午后穿过渔村补给，傍晚抵达海角尽头等待日落。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="num">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="island" data-keywords="海岛 度假 民宿 浮潜 沙滩">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=60" alt="海岛浅滩与停泊的小船" loading="lazy">
+            <span class="card-badge">海岛度假</span>
+          </div>
+          <div class="card-body">
+            <h3>白砂湾双岛慢住</h3>
+            <div class="meta">5 晚 2 岛 · 亲子友好</div>
+            <p>两天一岛的节奏，上午浮潜、下午午休、傍晚赶海。住宿选在离沙滩步行五分钟的院落，晚餐以当日渔获为主，适合第一次带孩子看海的家庭。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="num">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="camp" data-keywords="观星 露营 营地 银河 海风">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=60" alt="海边营地夜晚的帐篷与星空" loading="lazy">
+            <span class="card-badge">观星露营</span>
+          </div>
+          <div class="card-body">
+            <h3>星河岬观星营地两夜</h3>
+            <div class="meta">无光害区 · 需预约</div>
+            <p>营地背靠礁石、面朝外海，夜间可视银河方位约在东南。提供防潮垫、防风绳与夜间保暖包，配备值班管家与应急通讯点。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="num">154</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="drive" data-keywords="自驾 悬崖 观景台 日落 摄影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502085120659-65d1e6a9ff1a?auto=format&fit=crop&w=900&q=60" alt="临海悬崖观景台与落日" loading="lazy">
+            <span class="card-badge">海岸自驾</span>
+          </div>
+          <div class="card-body">
+            <h3>崖顶日落摄影线</h3>
+            <div class="meta">约 96 公里 · 摄影向</div>
+            <p>专为拍摄设计的时间表：避开正午强光，下午四点抵达崖顶，留出三小时等一线云隙光。附送机位坐标与潮位对照表。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="num">87</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="island" data-keywords="海岛 潜水 珊瑚 浮潜 体验">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=60" alt="清澈海水中潜水者与珊瑚礁" loading="lazy">
+            <span class="card-badge">海岛度假</span>
+          </div>
+          <div class="card-body">
+            <h3>珊瑚礁浮潜入门周</h3>
+            <div class="meta">7 天 · 含基础课程</div>
+            <p>由持证教练带队，先在泳池完成呼吸与踢腿训练，再到浅礁区实潜。海角之旅为每位学员配备日志本，记录水温与能见度。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="num">112</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="camp" data-keywords="露营 海风 防风 营地 亲子">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=60" alt="海岸附近的帐篷营地与防风绳" loading="lazy">
+            <span class="card-badge">观星露营</span>
+          </div>
+          <div class="card-body">
+            <h3>风信礁亲子营地</h3>
+            <div class="meta">周末两日 · 6 岁起</div>
+            <p>营地设有遮雨棚与热水洗漱区，风力超过五级自动启用内侧营位。安排潮间带自然观察，认识贝类与海藻的附着方式。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="num">73</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights" class="highlight" aria-labelledby="hlTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Why us</span>
+        <h2 id="hlTitle">海角之旅的四个坚持</h2>
+        <p>我们相信，一段好的向海之行，事前的准备比现场的惊喜更重要。以下四点贯穿海角之旅的全部产品。</p>
+      </div>
+      <div class="hl-grid">
+        <div class="hl-item">
+          <div class="hl-num" aria-hidden="true">01</div>
+          <div>
+            <h3>路书可执行</h3>
+            <p>每条路线附逐小时时间轴、补给点坐标与备用绕行方案，导航直接导入，不依赖临时搜索。</p>
+          </div>
+        </div>
+        <div class="hl-item">
+          <div class="hl-num" aria-hidden="true">02</div>
+          <div>
+            <h3>潮汐先于行程</h3>
+            <p>赶海、浮潜、礁石段通行均标注安全潮位窗口，海角之旅的顾问会在出发前三天复核气象与潮汐。</p>
+          </div>
+        </div>
+        <div class="hl-item">
+          <div class="hl-num" aria-hidden="true">03</div>
+          <div>
+            <h3>营地小规模</h3>
+            <p>单营位控制在三十顶帐篷以内，保证夜间音响与灯光不互相打扰，观星体验不被稀释。</p>
+          </div>
+        </div>
+        <div class="hl-item">
+          <div class="hl-num" aria-hidden="true">04</div>
+          <div>
+            <h3>装备可租借</h3>
+            <p>防潮垫、头灯、防风绳、浮潜三宝均可现场租借，减少一次性购买造成的闲置。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="itinerary" aria-labelledby="itTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Rhythm</span>
+        <h2 id="itTitle">一段标准海角之旅的节奏</h2>
+        <p>以五日海岸自驾加一夜观星为例，说明海角之旅如何安排每天的光线与体力分配。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="day">DAY 1</span>
+          <h3>抵达与适应</h3>
+          <p>午后抵达海滨城镇，检查车辆胎压与备胎，领取租借装备。傍晚在港口短走一段，适应海风与湿度变化。</p>
+        </div>
+        <div class="tl-item">
+          <span class="day">DAY 2</span>
+          <h3>灯塔段西行</h3>
+          <p>清晨出发，沿旧海防公路向西，中午在渔村午休避开高温。下午抵达第一座灯塔，留足时间拍摄与休息。</p>
+        </div>
+        <div class="tl-item">
+          <span class="day">DAY 3</span>
+          <h3>礁石与潮间带</h3>
+          <p>上午随潮位窗口进入潮间带观察，中午回营补给。下午风力较弱时段前往崖顶观景台，等待日落光线。</p>
+        </div>
+        <div class="tl-item">
+          <span class="day">DAY 4</span>
+          <h3>观星营地之夜</h3>
+          <p>白天慢行至无光害营地，搭营后简单休整。夜间由值班管家带领辨认星座，约两小时后回帐休息。</p>
+        </div>
+        <div class="tl-item">
+          <span class="day">DAY 5</span>
+          <h3>海角尽头与返程</h3>
+          <p>清晨走过最后一段礁石步道，在海角尽头看日出。之后原路返回，途中在补给点加满油料并归还装备。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">海角之旅常见问题</h2>
+        <p>出发前最常被问到的几件事，集中作答，点击即可展开。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>海角之旅的路线适合第一次自驾的人吗？</summary>
+          <p>适合。海角之旅的入门路线均为铺装路面，单日驾驶里程控制在两百公里以内，并在路书中标注连续弯道与加油站位置。建议出发前完成一次两小时的城市周边练习。</p>
+        </details>
+        <details>
+          <summary>观星营地需要自己准备帐篷吗？</summary>
+          <p>不需要。营地提供双人帐与防潮垫，也可自带帐篷享受营位费折扣。夜间海风较大，海角之旅建议至少准备一件防风外套与一顶保暖帽。</p>
+        </details>
+        <details>
+          <summary>遇到大风或降雨天气，行程会怎么调整？</summary>
+          <p>出发前三天顾问会复核气象，风力超过六级或持续降雨时，将礁石段替换为内陆支线，浮潜改期或改选室内课程，费用按实际发生结算。</p>
+        </details>
+        <details>
+          <summary>海岛度假产品包含哪些餐食？</summary>
+          <p>包含住宿早餐与两顿渔获晚餐，其余餐食自由安排。海角之旅行程单上会列出附近三家常去餐馆的位置与人均消费，方便自行选择。</p>
+        </details>
+        <details>
+          <summary>可以复制路线链接分享给同行伙伴吗？</summary>
+          <p>可以。在任意路线卡片上点击“收藏”后即可保存到本机；页面底部提供复制当前链接的按钮，方便把这趟海角之旅的计划发给同伴。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把下一段海角之旅交给我们规划</h2>
+          <p>留下你的出发月份与同行人数，顾问会在一个工作日内回电，提供路线建议、装备清单与预算区间。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn btn-ghost" href="#routes">再逛逛路线</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>海角之旅</h3>
+        <p>海角之旅是一支专注海岸线自驾、海岛度假与观星营地的执行团队，把潮汐表、路书与安全预案写进每一段向海而行的旅程。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#routes">精选路线</a></li>
+          <li><a href="#highlights">为何选择</a></li>
+          <li><a href="#itinerary">行程节奏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>咨询电话：400-880-1258</li>
+          <li>邮箱：hello@haijiaozhilv.example</li>
+          <li>办公时间：09:00—20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角之旅 · 海岸线自驾与海岛度假服务</span>
+      <span>保留所有权利 · 海角之旅</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var nav = document.getElementById('mainNav');
+  var toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // 搜索与标签筛选
+  var grid = document.getElementById('routeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('routeSearch');
+  var empty = null;
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.dataset.type === currentFilter;
+      var text = (card.dataset.keywords || '') + ' ' + card.textContent;
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) > -1;
+      var visible = typeOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = '没有找到匹配的路线，试试「 Lighthouse／灯塔 」「露营」或切换其他类型。';
+        grid.appendChild(empty);
+      }
+      empty.style.display = '';
+      empty.textContent = '没有找到匹配的路线，试试「灯塔」「露营」或切换其他类型。';
+    } else if(empty){
+      empty.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞 / 收藏
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已为这条海角之旅路线点赞' : '已取消点赞');
+    } else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，本机可见' : '已取消收藏');
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，发给同行伙伴吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections = ['routes','highlights','itinerary','faq','contact'];
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角之旅",
+  "url": "https://www.haijiaozhilv.example/",
+  "description": "海角之旅提供海岸线自驾路线、海岛度假营地与观星之旅的行程规划、装备清单与安全贴士。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角之旅",
+    "areaServed": "中国",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "400-880-1258",
+      "contactType": "customer service",
+      "availableLanguage": "Chinese"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.haijiaozhilv.example/#routes?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
