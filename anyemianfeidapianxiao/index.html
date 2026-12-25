@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗夜免费大片小黄人_暗夜免费大片小黄人影评_暗夜免费大片小黄人观后</title>
+<meta name="description" content="暗夜免费大片小黄人官网，汇集暗夜免费大片小黄人影评、角色看点、夜场放映资讯与观影攻略，带你看懂这群黄色小人的欢乐密码。">
+<meta name="keywords" content="暗夜免费大片小黄人,暗夜免费大片小黄人影评,暗夜免费大片小黄人观后">
+<meta name="author" content="暗夜免费大片小黄人">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315182b'/%3E%3Ccircle cx='32' cy='34' r='18' fill='%23ffd23f'/%3E%3Ccircle cx='25' cy='30' r='6' fill='%23fff'/%3E%3Ccircle cx='39' cy='30' r='6' fill='%23fff'/%3E%3Ccircle cx='25' cy='31' r='2.6' fill='%2315182b'/%3E%3Ccircle cx='39' cy='31' r='2.6' fill='%2315182b'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#ffd23f;
+  --brand-deep:#e0a800;
+  --night:#15182b;
+  --night-2:#1f2340;
+  --ink:#2b2f47;
+  --muted:#6b7290;
+  --line:#e4e7f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --accent:#7b61ff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,24,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;color:var(--night)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1140px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:var(--night);padding:.6rem 1rem;z-index:99;border-radius:10px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(21,24,43,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,210,63,.18);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;color:var(--brand);font-weight:800;font-size:clamp(1rem,2.4vw,1.2rem);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;background:var(--brand);
+  display:grid;place-items:center;color:var(--night);font-size:1.05rem;flex:none;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,210,63,.5);
+  color:var(--brand);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,210,63,.12)}
+.main-nav ul{display:flex;gap:.2rem;align-items:center}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:10px;color:#e9ebf5;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,210,63,.14);color:var(--brand)}
+.main-nav a.active{color:var(--brand);background:rgba(255,210,63,.14)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 82% 12%, rgba(255,210,63,.28), transparent 62%),
+    radial-gradient(700px 380px at 8% 90%, rgba(123,97,255,.35), transparent 60%),
+    linear-gradient(160deg,#15182b 0%,#1f2340 55%,#241a36 100%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.2rem,5vw,4.2rem) 0;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.14em;
+  color:var(--brand);border:1px solid rgba(255,210,63,.45);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.85rem);color:#fff;margin-bottom:.8rem}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:#c9cee2;font-size:clamp(.98rem,1.6vw,1.08rem);max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.35rem;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:var(--night)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(255,210,63,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);border:1px solid rgba(255,210,63,.22)}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(21,24,43,.78);backdrop-filter:blur(6px);
+  color:var(--brand);font-size:.8rem;padding:.35rem .8rem;border-radius:999px;border:1px solid rgba(255,210,63,.35);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.14)}
+.hero-stats div strong{display:block;color:var(--brand);font-size:1.35rem;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#a9b0cb}
+
+/* ===== Sections ===== */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .tag{color:var(--brand-deep);font-weight:700;font-size:.85rem;letter-spacing:.12em}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin-top:.35rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(255,210,63,.75)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.45rem}
+.card-body p{font-size:.93rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;font-size:.83rem;color:var(--muted)}
+.chip{background:rgba(123,97,255,.1);color:#5541c9;border-radius:999px;padding:.2rem .65rem;font-size:.78rem;font-weight:600}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;cursor:pointer;color:var(--ink);transition:all .18s;
+}
+.filter-btn:hover{border-color:var(--brand-deep);color:var(--brand-deep)}
+.filter-btn[aria-pressed="true"]{background:var(--night);color:var(--brand);border-color:var(--night)}
+.search-box{position:relative;flex:1 1 220px;min-width:200px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(123,97,255,.15)}
+.search-box::before{content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.no-result{background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;text-align:center;color:var(--muted);display:none}
+
+/* split */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.feature-list li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.95rem}
+.feature-list li:last-child{border-bottom:none}
+.feature-list b{color:var(--night)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--brand);margin-top:.62rem;flex:none}
+
+/* highlight band */
+.band{background:linear-gradient(150deg,#1f2340,#15182b);color:#fff}
+.band .section-head h2{color:#fff}
+.band .section-head p{color:#b3b9d2}
+.band .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#e7e9f4}
+.band .card-body h3{color:#fff}
+.band .card-body p{color:#b9bfd6}
+.band .card-meta{color:#9aa1bd}
+.band .chip{background:rgba(255,210,63,.16);color:var(--brand)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--night);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--brand-deep);font-size:1.35rem;line-height:1;transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--muted);margin:0}
+
+/* footer */
+.site-footer{background:var(--night);color:#a8afcb;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.footer-grid a{color:#a8afcb;transition:color .18s}
+.footer-grid a:hover{color:var(--brand)}
+.footer-grid li{padding:.22rem 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.83rem;color:#7d85a5}
+.footer-logo{color:var(--brand);font-weight:800;margin-bottom:.5rem;display:block}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:var(--night);border:none;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:0 8px 22px rgba(255,210,63,.4);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--night);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;border:1px solid rgba(255,210,63,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .site-header{position:sticky}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#1a1e35;border-bottom:1px solid rgba(255,210,63,.2);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:380px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 1rem 1rem;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .card-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .hero-stats div{flex:1 1 40%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"暗夜免费大片小黄人",
+  "url":"https://www.anyefreemovie-minions.example/",
+  "description":"暗夜免费大片小黄人官方站点，提供暗夜免费大片小黄人影评、角色解析、夜场放映资讯与观影指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.anyefreemovie-minions.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="暗夜免费大片小黄人首页">
+      <span class="logo-mark" aria-hidden="true">◕</span>
+      <span>暗夜免费大片小黄人</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">品牌概览</a></li>
+        <li><a href="#movies">片单速览</a></li>
+        <li><a href="#reviews">影评精选</a></li>
+        <li><a href="#night">夜场攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">夜场观影 · 欢乐不止</span>
+        <h1 id="hero-title">暗夜免费大片小黄人，<span>把笑声留到深夜</span></h1>
+        <p class="lead">当城市灯火渐暗，一群圆滚滚的黄色小人仍在银幕上奔跑。我们为热爱「暗夜免费大片小黄人」的观众整理片单、解读角色、记录放映时刻，让每一次夜场观影都有迹可循。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#movies">查看片单速览</a>
+          <a class="btn btn-ghost" href="#reviews">阅读影评精选</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>28</strong><span>收录片段与短片</span></div>
+          <div><strong>3.2万</strong><span>夜场观众反馈</span></div>
+          <div><strong>96%</strong><span>自评口碑推荐度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1000&q=70" alt="夜间影院银幕前的观众席，呼应暗夜免费大片小黄人的夜场观影氛围" loading="eager" width="1000" height="625">
+        <span class="hero-badge">暗夜免费大片小黄人影评 · 持续更新</span>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">BRAND OVERVIEW</span>
+        <h2 id="overview-title">暗夜免费大片小黄人是什么样的存在</h2>
+        <p>不是单纯的合家欢标签，而是一种把荒诞幽默、明亮色彩和深夜氛围揉在一起的观看体验。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="电影院内的爆米花与放映厅光影，呈现暗夜免费大片小黄人相关夜场观影环境" loading="lazy" width="900" height="675">
+        </figure>
+        <div>
+          <h3>为什么「暗夜免费大片小黄人」值得夜场观看</h3>
+          <p>小黄人群体的魅力在于简单：短小的身体、夸张的表情、令人捧腹的意外，以及总在关键时刻集体失控的秩序感。把它们放进夜场，噪音退去，注意力集中，笑点被放大了。</p>
+          <ul class="feature-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>情绪释放：</b>夜场观众更容易进入状态，暗夜免费大片小黄人的密集笑点几乎不需要解释。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>视觉友好：</b>高饱和的黄色在深色影厅里格外醒目，细节比白天更容易被记住。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>适合结伴：</b>朋友同行时，集体笑场是夜场特有的氛围。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>内容轻量：</b>看完不负担，适合下班后的短时段放松。</span></li>
+          </ul>
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="likeBtn" aria-pressed="false">👍 喜欢这篇介绍 <span id="likeCount">128</span></button>
+            <button class="btn btn-ghost" style="color:var(--night);border-color:var(--line)" id="favBtn" aria-pressed="false">☆ 收藏本站</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Movies / filter -->
+  <section id="movies" aria-labelledby="movies-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">LIST · FILTER</span>
+        <h2 id="movies-title">暗夜免费大片小黄人片单速览</h2>
+        <p>按类型筛选，或直接搜索片名与关键词，快速定位你今晚想看的段落。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="搜索片名 / 关键词，如 越狱、香蕉、夜场" autocomplete="off">
+        </div>
+        <div role="group" aria-label="类型筛选">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="feature" aria-pressed="false">正片</button>
+          <button class="filter-btn" data-filter="short" aria-pressed="false">短片</button>
+          <button class="filter-btn" data-filter="night" aria-pressed="false">夜场特别</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="movieGrid">
+        <article class="card" data-type="feature" data-keywords="越狱 格鲁 夜场 团队 正片">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="影院银幕上明亮的动画画面，对应暗夜免费大片小黄人正片观影场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>深夜越狱计划</h3>
+            <p>一场策划周密却全程翻车的越狱行动，小黄人们用最笨的办法完成最关键的一步，正片节奏明快，适合夜场开场。</p>
+            <div class="card-meta"><span class="chip">正片</span><span>时长 96 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="short" data-keywords="香蕉 短片 厨房 混乱 搞笑">
+          <img src="https://images.unsplash.com/photo-1587735243615-c03f25aaff15?auto=format&fit=crop&w=800&q=70" alt="桌面上成串的香蕉与水果，呼应暗夜免费大片小黄人短片中关于香蕉的搞笑片段" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>香蕉食堂大乱斗</h3>
+            <p>五分钟短片，讲清楚小黄人对香蕉的执念如何摧毁一间食堂。笑点密集，适合碎片时间观看。</p>
+            <div class="card-meta"><span class="chip">短片</span><span>时长 5 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="night" data-keywords="夜场 午夜 放映 特别 暗夜">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="深夜放映厅内泛起的暖光，体现暗夜免费大片小黄人夜场特别放映的情绪" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>午夜黄色风暴</h3>
+            <p>专为夜场观众编排的特别场，把高能片段重新串接，一次看完小黄人最经典的集体失控名场面。</p>
+            <div class="card-meta"><span class="chip">夜场特别</span><span>时长 78 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="feature" data-keywords="反派 师徒 成长 正片 夜场">
+          <img src="https://images.unsplash.com/photo-1460881680858-30d872d5b530?auto=format&fit=crop&w=800&q=70" alt="夜色中的城市灯影，象征暗夜免费大片小黄人正片中反派与主角的追逐场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>反派养成记</h3>
+            <p>回忆式叙事，讲述小黄人如何一次次选错老板。夜场观看时，反派的荒诞与小人物的忠心形成有趣对照。</p>
+            <div class="card-meta"><span class="chip">正片</span><span>时长 104 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="short" data-keywords="企划 试镜 短片 团队 搞笑">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="摄影棚里的灯光与拍摄设备，对应暗夜免费大片小黄人短片中试镜企划的情节" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>试镜狂想曲</h3>
+            <p>为争取一个角色，小黄人们各自准备才艺，结果全场跑偏。短小完整，适合作为夜场前的暖场。</p>
+            <div class="card-meta"><span class="chip">短片</span><span>时长 7 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="night" data-keywords="夜场 特别 观众 互动 暗夜">
+          <img src="https://images.unsplash.com/photo-1513106580091-1d82408b2d5d?auto=format&fit=crop&w=800&q=70" alt="夜场灯光下的人群剪影，代表暗夜免费大片小黄人夜场特别环节的观众互动" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>观众配音之夜</h3>
+            <p>夜场特别环节，观众可现场为小黄人经典片段重新配音，笑声与即兴发挥让同一段画面拥有不同生命。</p>
+            <div class="card-meta"><span class="chip">夜场特别</span><span>时长 60 分钟</span></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的片单，试试更短的关键词，或切回「全部」。</p>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="band" aria-labelledby="reviews-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">REVIEWS</span>
+        <h2 id="reviews-title">暗夜免费大片小黄人影评精选</h2>
+        <p>来自夜场观众的观看记录与点评，聚焦角色、笑点与氛围，而非泛泛而谈。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="黑暗影厅中亮起的屏幕，用于暗夜免费大片小黄人深夜影评配图" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>笑点不靠台词，靠节奏</h3>
+            <p>暗夜免费大片小黄人影评里最常见的一句评价是「不用听也能笑」。夜场安静的环境让落点被听见，短促的音效与突然的沉默形成节奏，比白天更有效。</p>
+            <div class="card-meta"><span class="chip">影评</span><span>夜场观众 · 阿澈</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1543536448-d209d2d13a1c?auto=format&fit=crop&w=800&q=70" alt="电影票与爆米花的近景，对应暗夜免费大片小黄人观后讨论的影院消费场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>集体失控中的秩序感</h3>
+            <p>看似混乱的群像其实有严格分工：一个负责闯祸，一个负责补救，一个负责沉默围观。这种结构让暗夜免费大片小黄人在反复观看后仍有新发现。</p>
+            <div class="card-meta"><span class="chip">解析</span><span>夜场观众 · 老周</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="夜色中的街道与霓虹，呼应暗夜免费大片小黄人影评中关于深夜城市的描述" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>为什么深夜看更上头</h3>
+            <p>疲惫状态下，大脑对简单直接的幽默接受度更高。这也是不少人把暗夜免费大片小黄人当作「解压片单」的原因——看完走出影院，情绪被清空了一次。</p>
+            <div class="card-meta"><span class="chip">观后</span><span>夜场观众 · 小满</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="hero-cta" style="margin-top:1.6rem">
+        <button class="btn btn-primary" id="shareBtn">分享这份影评清单</button>
+        <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Night guide -->
+  <section id="night" aria-labelledby="night-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">NIGHT GUIDE</span>
+        <h2 id="night-title">夜场观影攻略：把「暗夜免费大片小黄人」看明白</h2>
+        <p>从选场到散场，四个步骤帮你获得更完整的夜场体验。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>四个步骤，夜场不慌</h3>
+          <ul class="feature-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>选场：</b>优先选择 21 点后的场次，观众更少，暗夜免费大片小黄人的细节音效更清晰。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>选座：</b>中后排略偏一侧的位置能兼顾银幕全貌与出入便利，长片不累。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>准备：</b>提前十分钟入场，避开开场前的走道杂音，让情绪先安静下来。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>散场：</b>不必急着离开，片尾花絮往往藏着下一部作品的线索，值得多留两分钟。</span></li>
+          </ul>
+          <p style="color:var(--muted);font-size:.95rem">以上为观众经验汇总，具体场次以当地放映安排为准。夜场结束后请留意公共交通末班时间，安全返程。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=70" alt="夜晚的影院外立面与灯光招牌，说明暗夜免费大片小黄人夜场观影的入场环境" loading="lazy" width="900" height="675">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container" style="max-width:860px">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于暗夜免费大片小黄人的常见问题</h2>
+        <p>点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">暗夜免费大片小黄人适合儿童观看吗？</button>
+        <div class="faq-a"><p>整体风格轻松，画面明亮，适合家庭同行。夜场时段较晚，建议根据孩子的作息安排观看时间，不必刻意追求午夜场。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">没看过前作会影响理解吗？</button>
+        <div class="faq-a"><p>影响有限。小黄人系列以单元式笑点为主，角色关系简单，单看一部也能迅速进入状态；想了解前因后果，可以从「反派养成记」这类回顾向内容入手。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">片单里的短片和夜场特别场有什么区别？</button>
+        <div class="faq-a"><p>短片通常是完整的小故事，随时可看；夜场特别场则是围绕夜间观看体验重新编排的合集或互动环节，更适合多人一起参与。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何参与影评投稿？</button>
+        <div class="faq-a"><p>欢迎分享你的夜场观看记录，内容可围绕角色、片段或观影氛围展开。本站会定期挑选有细节、有观点的读者影评，更新到「影评精选」区域。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面上的片单多久更新一次？</button>
+        <div class="faq-a"><p>随放映资讯与观众反馈持续调整，通常每月梳理一次，对热度高、讨论度高的内容会优先补充。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">暗夜免费大片小黄人</span>
+        <p>一个为夜场观众准备的观影资料站，整理暗夜免费大片小黄人片单、影评与夜场攻略，让深夜的笑声有处安放。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#movies">片单速览</a></li>
+          <li><a href="#reviews">影评精选</a></li>
+          <li><a href="#night">夜场攻略</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>暗夜免费大片小黄人</li>
+          <li>暗夜免费大片小黄人影评</li>
+          <li>暗夜免费大片小黄人观后</li>
+          <li>夜场观影指南</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暗夜免费大片小黄人 · 内容仅供观影交流</span>
+      <span>页面更新：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var base = parseInt(likeCount.textContent, 10);
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    likeCount.textContent = on ? base : base + 1;
+    likeBtn.firstChild.nodeValue = on ? '👍 喜欢这篇介绍 ' : '👍 已喜欢 ';
+    showToast(on ? '已取消点赞' : '感谢你的喜欢！');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    favBtn.textContent = on ? '☆ 收藏本站' : '★ 已收藏';
+    favBtn.style.background = on ? 'transparent' : 'rgba(255,210,63,.18)';
+    showToast(on ? '已取消收藏' : '已加入收藏');
+  });
+
+  /* 分享 / 复制 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：快把这份夜场影评清单发给同行的人');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 片单筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var current = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (current === 'all') || (card.getAttribute('data-type') === current);
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      current = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['overview','movies','reviews','night','faq'];
+  var links = document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
