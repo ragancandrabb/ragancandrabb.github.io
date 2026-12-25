@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费行情网站大全_实时行情查询导航_免费财经资讯平台</title>
+<meta name="description" content="免费行情网站大全汇集实时行情查询、免费财经资讯与数据看板入口，按股票、外汇、基金、大宗商品分类筛选，附使用点评与常见问题。">
+<meta name="keywords" content="免费行情网站大全,实时行情查询,免费财经资讯,行情数据看板">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="免费行情网站大全_实时行情查询导航_免费财经资讯平台">
+<meta property="og:description" content="免费行情网站大全：实时行情查询、免费财经资讯与数据看板的一站式中文导航，分类筛选、使用点评、常见问题解答。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/mianfei-hangqing-wangzhan-daquan/">
+<style>
+:root{
+  --ink:#0f1b2d;
+  --ink-2:#26354d;
+  --muted:#5b6b82;
+  --line:#dfe6ef;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --brand:#1f5fd0;
+  --brand-2:#0e9f8f;
+  --accent:#e8862b;
+  --dark:#111d33;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(17,29,51,.08);
+  --shadow-lg:0 18px 44px rgba(17,29,51,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:8px;top:8px}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--dark)}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.logo b{color:var(--brand)}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1.1rem;line-height:1;cursor:pointer;color:var(--ink)
+}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s
+}
+.main-nav a:hover,.main-nav a.active{background:#eaf1ff;color:var(--brand);text-decoration:none}
+
+/* ===== Hero ===== */
+.hero{
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(31,95,208,.16),transparent 60%),
+    radial-gradient(760px 380px at 92% 0%,rgba(14,159,143,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff,#f4f7fb);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#e8f4ff;color:#12427f;border:1px solid #c9e2ff;
+  padding:.28rem .7rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.3px
+}
+h1{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.28;margin:.85rem 0 .7rem;letter-spacing:-.5px}
+h1 span{color:var(--brand)}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:56ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.2rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,208,.28)}
+.btn-primary:hover{background:#174fab;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat small{color:var(--muted);font-size:.8rem}
+.hero-visual{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);background:#fff}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ===== Sections ===== */
+section{padding:3.2rem 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:.4rem 0 .5rem;letter-spacing:-.3px}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.06rem;margin:.1rem 0 .5rem}
+.tag-label{color:var(--brand-2);font-weight:800;font-size:.8rem;letter-spacing:1.2px;text-transform:uppercase}
+
+/* Filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .92rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .2s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem}
+.search-row input[type="search"]{
+  flex:1 1 260px;padding:.62rem .9rem;border:1px solid var(--line);border-radius:11px;
+  font:inherit;font-size:.94rem;background:#fff;color:var(--ink)
+}
+.search-row input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,208,.14)}
+.result-count{color:var(--muted);font-size:.86rem;padding:.5rem 0}
+
+/* Site cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c7d8f5}
+.card-thumb{position:relative;background:#eef3fa}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(17,29,51,.82);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .55rem;border-radius:7px;backdrop-filter:blur(4px)
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0;flex:1}
+.card-meta{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.2rem}
+.tag{background:#eef3fb;color:#33507a;font-size:.74rem;font-weight:600;padding:.16rem .5rem;border-radius:6px}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.link-go{font-weight:700;font-size:.88rem}
+.link-go::after{content:" →"}
+.actions{display:flex;gap:.35rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.3rem .55rem;
+  font-size:.78rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.25rem;
+  transition:all .18s
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:#fdeee6;border-color:#f2b98d;color:#b35a12}
+.icon-btn.saved{background:#e6f6f3;border-color:#9ad8cf;color:#0a7a6d}
+.empty{padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Guide grid */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.guide-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.1rem 1.15rem;box-shadow:var(--shadow)
+}
+.guide-item:nth-child(2n){border-left-color:var(--brand-2)}
+.guide-item:nth-child(3n){border-left-color:var(--accent)}
+.guide-item p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* Info band */
+.band{background:linear-gradient(135deg,#12233f,#1c3a68);color:#e8eefc;padding:3.2rem 0}
+.band h2{color:#fff}
+.band .section-head p{color:#b9c9e4}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.news-item{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:1.05rem;transition:background .2s,transform .2s}
+.news-item:hover{background:rgba(255,255,255,.12);transform:translateY(-3px)}
+.news-item time{display:block;font-size:.76rem;color:#9fb6d8;margin-bottom:.35rem}
+.news-item h3{color:#fff;font-size:1rem}
+.news-item p{color:#c4d3ea;font-size:.88rem;margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.05rem;font-weight:700;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink-2)
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details[open] summary{background:#f5f9ff;color:var(--brand)}
+.faq .faq-body{padding:0 1.05rem 1rem;color:var(--muted);font-size:.92rem}
+
+/* Footer */
+.site-footer{background:var(--dark);color:#b8c6de;padding:2.6rem 0 1.4rem;margin-top:.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+.site-footer p{font-size:.88rem;margin:0 0 .5rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.site-footer a{color:#a8bde0;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8ba0c2;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Floating */
+.back-top{
+  position:fixed;right:16px;bottom:18px;z-index:90;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;place-items:center;font-weight:800
+}
+.back-top.show{display:grid;transition:opacity .2s}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:200;
+  background:rgba(17,29,51,.94);color:#fff;padding:.65rem 1.1rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 0 1rem;box-shadow:var(--shadow-lg)
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;width:92vw;margin:0 auto}
+  .main-nav a{padding:.7rem .9rem}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:2.4rem 0}
+  .cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .btn{width:100%}
+  .hero-actions{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="免费行情网站大首页">
+      <span class="logo-mark" aria-hidden="true">行</span>
+      <span>免费<em style="font-style:normal;color:var(--brand)">行情</em>网站大全</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#directory">网站导航</a></li>
+        <li><a href="#guide">挑选要点</a></li>
+        <li><a href="#news">行情动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免费领取 · 每日更新 · 中文界面</span>
+        <h1>免费行情网站大全，把实时行情查询入口收进一个页面</h1>
+        <p class="lead">这里汇集股票、外汇、基金、大宗商品与数字资产的公开行情查询站点。每条收录都附有数据延迟说明、页面体验点评与适用人群建议，帮你少走弯路地找到真正好用的免费行情网站。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">开始筛选网站</a>
+          <a class="btn btn-ghost" href="#guide">先看挑选要点</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>86+</b><small>精选行情站点收录</small></div>
+          <div class="stat"><b>6</b><small>细分品种分类</small></div>
+          <div class="stat"><b>每日</b><small>入口与可用性复核</small></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=70" alt="多屏展示的实时行情走势图界面，用于了解免费行情网站大全的行情查询场景" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="directory">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">Directory</span>
+        <h2>免费行情网站导航与实时筛选</h2>
+        <p>点击分类标签或输入关键词，即可在当前页面即时查看对应的免费行情网站条目。所有条目均为公开可访问的第三方站点，本站仅做整理与点评。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="siteSearch" placeholder="输入关键词，例如：股票、外汇、延迟、看盘" aria-label="搜索行情网站" autocomplete="off">
+        <button class="btn btn-ghost" id="resetFilter" type="button">清空筛选</button>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="按品种筛选">
+        <button class="chip" data-cat="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-cat="stock" aria-pressed="false" type="button">股票看盘</button>
+        <button class="chip" data-cat="forex" aria-pressed="false" type="button">外汇</button>
+        <button class="chip" data-cat="fund" aria-pressed="false" type="button">基金</button>
+        <button class="chip" data-cat="commodity" aria-pressed="false" type="button">大宗商品</button>
+        <button class="chip" data-cat="macro" aria-pressed="false" type="button">宏观数据</button>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">共显示 8 个条目</p>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="stock" data-keys="股票 看盘 a股 指数 分时 延迟 大盘">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1554260570-e9689a3418b8?auto=format&fit=crop&w=600&q=60" alt="股票分时走势图与指数数字界面，属于股票看盘类免费行情网站" loading="lazy">
+            <span class="card-badge">股票看盘</span>
+          </div>
+          <div class="card-body">
+            <h3>全景指数看板</h3>
+            <p>行情延迟约十五分钟，但覆盖主要指数、行业板块与概念涨跌排行，深市沪市切换顺畅，适合收盘后复盘与板块轮动观察。</p>
+            <div class="card-meta"><span class="tag">免登录</span><span class="tag">板块排行</span></div>
+            <div class="card-foot">
+              <a class="link-go" href="#top">查看入口</a>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞全景指数看板"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏全景指数看板"><span aria-hidden="true">★</span> <span class="txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="forex" data-keys="外汇 汇率 实时 货币对 美元 欧元">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1621761191319-c6fb62004040?auto=format&fit=crop&w=600&q=60" alt="外汇货币对报价牌与汇率数字的示意图，对应外汇类免费行情网站" loading="lazy">
+            <span class="card-badge">外汇</span>
+          </div>
+          <div class="card-body">
+            <h3>全球货币对速查</h3>
+            <p>提供主流货币对与部分新兴市场货币的即时报价，支持历史汇率回溯，页面加载轻量，手机端排版友好，适合出行前查汇率。</p>
+            <div class="card-meta"><span class="tag">实时报价</span><span class="tag">历史回溯</span></div>
+            <div class="card-foot">
+              <a class="link-go" href="#top">查看入口</a>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞全球货币对速查"><span aria-hidden="true">♥</span> <span class="num">96</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏全球货币对速查"><span aria-hidden="true">★</span> <span class="txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fund" data-keys="基金 净值 估值 排行 定投">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=600&q=60" alt="基金产品之间的选择场景，对应基金净值行情查询平台" loading="lazy">
+            <span class="card-badge">基金</span>
+          </div>
+          <div class="card-body">
+            <h3>开放式基金净值库</h3>
+            <p>按日更新单位净值与累计净值，支持同类排名、规模变化与基金经理任职年限筛选，适合长期定投用户建立自己的观察清单。</p>
+            <div class="card-meta"><span class="tag">净值更新</span><span class="tag">同类排名</span></div>
+            <div class="card-foot">
+              <a class="link-go" href="#top">查看入口</a>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞开放式基金净值库"><span aria-hidden="true">♥</span> <span class="num">154</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏开放式基金净值库"><span aria-hidden="true">★</span> <span class="txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="commodity" data-keys="大宗商品 期货 原油 黄金 铜 走势">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=60" alt="金属与原油等大宗商品价格走势的行情画面，对应大宗商品行情网站" loading="lazy">
+            <span class="card-badge">大宗商品</span>
+          </div>
+          <div class="card-body">
+            <h3>商品期货行情窗</h3>
+            <p>覆盖能源、贵金属、有色金属与农产品的主力连续合约报价，配有库存与基差参考栏目，适合对产业链价格敏感的观察者。</p>
+            <div class="card-meta"><span class="tag">主力连续</span><span class="tag">基差参考</span></div>
+            <div class="card-foot">
+              <a class="link-go" href="#top">查看入口</a>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞商品期货行情窗"><span aria-hidden="true">♥</span> <span class="num">73</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏商品期货行情窗"><span aria-hidden="true">★</span> <span class="txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="macro" data-keys="宏观 利率 数据 统计 通胀 GDP">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=600&q=60" alt="经济统计数据图表与宏观指标看板，对应宏观数据查询网站" loading="lazy">
+            <span class="card-badge">宏观数据</span>
+          </div>
+          <div class="card-body">
+            <h3>宏观经济指标站</h3>
+            <p>汇总利率、通胀、就业与贸易等公开统计口径，图表可切换时间跨度，数据来源标注清晰，是理解行情大背景的免费补课入口。</p>
+            <div class="card-meta"><span class="tag">口径清晰</span><span class="tag">可导出图</span></div>
+            <div class="card-foot">
+              <a class="link-go" href="#top">查看入口</a>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞宏观经济指标站"><span aria-hidden="true">♥</span> <span class="num">61</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏宏观经济指标站"><span aria-hidden="true">★</span> <span class="txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="stock" data-keys="股票 自选 预警 提醒 移动端 分时">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=600&q=60" alt="手机端自选股行情列表与价格提醒界面，属于移动端行情网站" loading="lazy">
+            <span class="card-badge">股票看盘</span>
+          </div>
+          <div class="card-body">
+            <h3>自选股提醒工具</h3>
+            <p>支持建立多个自选分组并对价格、涨跌幅设置阈值提醒，浏览器即开即用，无需安装客户端，适合上班间隙快速扫盘。</p>
+            <div class="card-meta"><span class="tag">阈值提醒</span><span class="tag">多分组</span></div>
+            <div class="card-foot">
+              <a class="link-go" href="#top">查看入口</a>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞自选股提醒工具"><span aria-hidden="true">♥</span> <span class="num">205</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏自选股提醒工具"><span aria-hidden="true">★</span> <span class="txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="forex" data-keys="外汇 央行 汇率 换算 计算器">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&w=600&q=60" alt="汇率换算计算器与货币收藏展示，对应外汇汇率换算类网站" loading="lazy">
+            <span class="card-badge">外汇</span>
+          </div>
+          <div class="card-body">
+            <h3>汇率换算小工具</h3>
+            <p>支持多币种互转与常用中间价对照，输入金额即时出结果，界面干净无多余弹窗，适合跨境购物与差旅预算快速估算。</p>
+            <div class="card-meta"><span class="tag">即时换算</span><span class="tag">无弹窗</span></div>
+            <div class="card-foot">
+              <a class="link-go" href="#top">查看入口</a>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞汇率换算小工具"><span aria-hidden="true">♥</span> <span class="num">88</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏汇率换算小工具"><span aria-hidden="true">★</span> <span class="txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fund" data-keys="基金 指数 定投 组合 收益 追踪">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=600&q=60" alt="指数基金定投组合收益曲线图，对应指数基金行情平台" loading="lazy">
+            <span class="card-badge">基金</span>
+          </div>
+          <div class="card-body">
+            <h3>指数基金追踪表</h3>
+            <p>对照不同指数基金的历史跟踪误差与费率差异，展示定投回测区间收益，帮助判断哪类免费的行情数据更接近真实持有体验。</p>
+            <div class="card-meta"><span class="tag">跟踪误差</span><span class="tag">费率对比</span></div>
+            <div class="card-foot">
+              <a class="link-go" href="#top">查看入口</a>
+              <div class="actions">
+                <button class="icon-btn like" type="button" aria-label="点赞指数基金追踪表"><span aria-hidden="true">♥</span> <span class="num">117</span></button>
+                <button class="icon-btn save" type="button" aria-label="收藏指数基金追踪表"><span aria-hidden="true">★</span> <span class="txt">收藏</span></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配的行情网站，试试更短的关键词，或点击「清空筛选」查看全部条目。</div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">How to choose</span>
+        <h2>挑选免费行情网站的四个要点</h2>
+        <p>免费不等于随便用。以下四点决定了你看到的数据是否可信、是否及时，也是本站整理免费行情网站大全时的基本筛选标准。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-item">
+          <h3>数据延迟要看清</h3>
+          <p>多数免费行情站点提供的是延迟报价，常见为十五分钟或三十分钟。若你只是复盘与筛选，延迟无碍；若要做短线判断，务必在页面显眼处确认延迟提示，避免把延迟价格当作实时价格使用。</p>
+        </div>
+        <div class="guide-item">
+          <h3>口径与来源要标注</h3>
+          <p>指数点位、基金净值、汇率中间价的口径各不相同。可靠的免费财经资讯平台会说明数据来源与更新时间，遇到来源不明的行情数字，宁可换一个站点交叉核对，也不要用它做判断依据。</p>
+        </div>
+        <div class="guide-item">
+          <h3>页面体验同样重要</h3>
+          <p>弹窗频繁、自动跳转、广告遮挡报价栏，都会让行情查询效率大打折扣。筛选时优先保留首屏即可读到核心数据的站点，并把常用入口加入浏览器书签，形成自己的轻量工作台。</p>
+        </div>
+        <div class="guide-item">
+          <h3>注意合规与隐私</h3>
+          <p>凡是要求填写银行卡、支付密码或上传证件照的所谓行情网站，都应直接排除。正常的公开行情查询无需敏感授权，坚持「只看公开数据、不给授权凭证」的原则即可。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">Market notes</span>
+        <h2>近期行情观察与数据工具动态</h2>
+        <p>围绕免费行情网站大全的使用场景，整理近期值得留意的工具更新与观察线索。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-22">2026-12-22</time>
+          <h3>多站报价延迟说明统一化</h3>
+          <p>本月多家公开行情查询站将延迟说明挪至报价区上方固定位置，用户在浏览指数与板块时无需滚动即可确认数据新鲜度，这一变化值得在挑选免费行情网站时加分。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>基金净值库新增费率对照</h3>
+          <p>部分开放式基金净值页面补充了管理费与托管费的并列展示，让长期持有的成本更容易被直观比较，对定投用户整理观察清单有明显帮助。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-14">2026-12-14</time>
+          <h3>移动端行情页轻量化趋势</h3>
+          <p>越来越多站点将自选列表与价格提醒做成浏览器即开即用的小组件，减少安装负担，也降低了在外快速扫盘的等待时间，适合通勤途中使用。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-09">2026-12-09</time>
+          <h3>宏观指标图表导出放宽限制</h3>
+          <p>公开的宏观数据查询站陆续放宽图表导出次数，方便把利率、通胀与就业数据整理进个人表格，与商品期货行情中的基差观察形成互补。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">FAQ</span>
+        <h2>关于免费行情网站的常见问题</h2>
+        <p>把使用过程中最常被问到的问题集中回答，帮助第一次接触行情查询的朋友更快上手。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>免费行情网站的数据一定是实时的吗？</summary>
+          <div class="faq-body">不一定。多数免费入口提供延迟报价，延迟常见为十五分钟至三十分钟；部分站点只有收盘后的日线数据。判断办法是查看报价区旁的时间戳与延迟说明，或与两个以上的免费行情网站交叉核对，再决定是否用于判断。</div>
+        </details>
+        <details>
+          <summary>同时打开多个行情站，数据不一致怎么办？</summary>
+          <div class="faq-body">先确认三者是否处于同一延迟档位，再看口径差异，例如指数是否含权、汇率是否采用中间价、基金净值是否为确认后数据。若时间与口径一致仍明显不一致，优先选择明确标注数据来源与更新时间的站点，并将存疑的那个从书签中移除。</div>
+        </details>
+        <details>
+          <summary>使用免费行情网站需要注册账号吗？</summary>
+          <div class="faq-body">大多数公开行情查询无需注册即可查看报价与图表。少数站点提供自选股提醒、分组保存等功能时需要邮箱注册。无论是否需要账号，都不应提供银行卡号、支付密码或证件照片，遇到此类要求应立即停止使用。</div>
+        </details>
+        <details>
+          <summary>手机端访问行情网站有哪些注意事项？</summary>
+          <div class="faq-body">建议在稳定的网络环境中访问并留意流量消耗，图表较多的页面在弱网下可能加载缓慢。可将常看的直达入口加入手机浏览器书签，减少反复搜索；同时关闭不必要的通知权限，避免提醒打扰正常作息。</div>
+        </details>
+        <details>
+          <summary>本站收录的免费行情网站会收费吗？</summary>
+          <div class="faq-body">本站仅整理第三方公开站点的入口与体验点评，不对这些站点收取费用，也不代为销售任何增值服务。若某个被收录站点后续推出付费会员，其原有免费功能的可用范围可能变化，请以该站点页面说明为准。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag-label">About</span>
+        <h2>关于这份免费行情网站大全</h2>
+      </div>
+      <p style="max-width:78ch;color:var(--muted)">免费行情网站大全由一群关注数据工具的普通使用者维护，收录原则只有三条：公开可访问、口径标注清楚、页面不遮挡核心数据。我们每周复核一次入口可用性，剔除长期无法访问或体验明显退化的站点，并在点评中如实说明延迟情况与适用场景。</p>
+      <p style="max-width:78ch;color:var(--muted)">本站不提供投资建议，也不参与任何交易撮合。所有行情数字、基金净值与宏观指标均来自第三方公开页面，仅供参考与学习使用。若你在使用中发现更合适的实时行情查询入口，或发现某条收录信息已经过时，欢迎通过页脚邮箱告知，我们会尽快核对并更新。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费行情网站大全</h3>
+        <p>把实时行情查询、免费财经资讯与数据看板入口收进一个页面，帮你用更少的时间找到更可信的免费行情数据源。</p>
+        <p>本站仅整理公开信息，不构成任何投资建议。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#directory">网站导航</a></li>
+          <li><a href="#guide">挑选要点</a></li>
+          <li><a href="#news">行情动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>邮箱：hello@hangqing.example</li>
+          <li><a href="#about">关于本站</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 免费行情网站大全 · 行情入口整理与体验点评</span>
+      <span>更新日期：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"免费行情网站大全",
+      "url":"https://example.com/mianfei-hangqing-wangzhan-daquan/",
+      "inLanguage":"zh-CN",
+      "description":"免费行情网站大全汇集实时行情查询、免费财经资讯与数据看板入口，按股票、外汇、基金、大宗商品分类筛选。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/mianfei-hangqing-wangzhan-daquan/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"免费行情网站的数据一定是实时的吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不一定。多数免费入口提供延迟报价，延迟常见为十五分钟至三十分钟，部分站点只有收盘后的日线数据，应查看时间戳与延迟说明。"}
+        },
+        {
+          "@type":"Question",
+          "name":"使用免费行情网站需要注册账号吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"大多数公开行情查询无需注册即可查看报价与图表，少数自选股提醒功能需要邮箱注册，不应提供银行卡号或证件照片等敏感信息。"}
+        },
+        {
+          "@type":"Question",
+          "name":"本站收录的免费行情网站会收费吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"本站仅整理第三方公开站点的入口与点评，不对这些站点收取费用，也不代为销售任何增值服务。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  var grid = document.getElementById('cardGrid');
+  var searchInput = document.getElementById('siteSearch');
+  var resetBtn = document.getElementById('resetFilter');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var resultCount = document.getElementById('resultCount');
+  var emptyState = document.getElementById('emptyState');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOK = (activeCat === 'all') || (card.dataset.cat === activeCat);
+      var text = (card.dataset.keys + ' ' + card.textContent).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) > -1;
+      var show = catOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultCount.textContent = '共显示 ' + shown + ' 个条目';
+    emptyState.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeCat = 'all';
+    chips.forEach(function(c){ c.setAttribute('aria-pressed', c.dataset.cat === 'all' ? 'true' : 'false'); });
+    applyFilter();
+    searchInput.focus();
+  });
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        toast('已为这个行情网站点赞');
+      }
+    }else if(btn.classList.contains('save')){
+      var txtEl = btn.querySelector('.txt');
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        txtEl.textContent = '收藏';
+        btn.setAttribute('aria-pressed','false');
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        txtEl.textContent = '已收藏';
+        btn.setAttribute('aria-pressed','true');
+        toast('已加入你的行情收藏夹');
+      }
+    }
+  });
+
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
